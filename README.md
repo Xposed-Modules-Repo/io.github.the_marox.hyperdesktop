@@ -7,8 +7,11 @@ Turns an external USB-C monitor into a **separate desktop display** (not a mirro
 - The monitor gets its own status bar and mouse cursor; apps opened there stay there
 - Neutralises Xiaomi's mirroring enforcer (`SecondaryDisplayPolicy`)
 - Starts [SmartDock](https://github.com/axel358/smartdock) (or Taskbar) on the monitor and turns off the phone screen
+- **Floating windows on the monitor** (experimental, off by default): move, snap to halves and quarters by dragging to the edges, free resize, click to bring to front, Win+Arrow keys to snap, maximize and minimize
 - Optional **touchpad mode**: the phone controls the monitor's pointer (tap, two-finger scroll and right click, pinch to zoom, edge swipe for Back), with the on-screen keyboard on the phone
 - Desktop keyboard shortcuts: Alt+Tab with preview bar, monitor screenshots, Win+Shift+Arrow to move apps between displays, Alt+F4, Win+D, Win+P…
+- **Auto-dim**: darkens the monitor following the phone's light sensor, pauses during HDR
+- Main switch to go back to stock without a reboot
 - Quick Settings tiles (Computer ↔ Mirroring, Touchpad), monitor density/resolution/refresh settings, diagnostic report
 
 ## Requirements
@@ -17,6 +20,6 @@ Turns an external USB-C monitor into a **separate desktop display** (not a mirro
 - Scope: **System Framework**, **System UI**, **Settings**, then reboot
 
 ## Limits
-No resizable windows or title bars: HyperOS doesn't expose AOSP's desktop windowing, so apps run full screen on the monitor.
+Floating windows are experimental and tested only on a Xiaomi 15; turn them on in the module's *Monitor* section. Without them, apps run full screen on the monitor.
 
 Full documentation, troubleshooting and source code: https://github.com/the-marox/HyperDesktopUnlock
